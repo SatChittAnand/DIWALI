@@ -34,24 +34,6 @@ Celebrate the Festival of Lights with this elegant, interactive fireworks animat
 - Create `Lantern` class with slow upward motion.
 - Vary opacity and speed for realism.
 
-### 💫 Glowing Text
-Add this to `style.css` for a pulsing header:
-
-```css
-@keyframes glow {
-  0% { text-shadow: 0 0 10px #ffcc00; }
-  50% { text-shadow: 0 0 20px #ff6600; }
-  100% { text-shadow: 0 0 10px #ffcc00; }
-}
-
-h1 {
-  animation: glow 2s infinite;
-  color: #fff;
-  font-family: 'Segoe UI', sans-serif;
-  text-align: center;
-}
-```
-
 ### 🔊 Sound Effects (Optional)
 - Use Web Audio API to add crackling or burst sounds on firework launch.
 
